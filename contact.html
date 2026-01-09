@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Mailtech for mailing and printing equipment solutions. Call (631) 586-2174 or send us a message. Serving NY, NJ, CT, PA and beyond.">
+    <title>Contact | Mailtech - Get in Touch</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <a href="index.html" class="logo">MAILTECH</a>
+            <nav class="nav">
+                <ul class="nav-links" id="navLinks">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item has-dropdown">
+                        <a href="products.html" class="nav-link">Products</a>
+                        <div class="dropdown-menu">
+                            <a href="products/mailing-equipment.html">Mailing Equipment</a>
+                            <a href="products/variable-web-printing.html">Variable Web Printing</a>
+                            <a href="products/packaging-equipment.html">Packaging Equipment</a>
+                            <a href="products/supplies-and-parts.html">Supplies & Parts</a>
+                        </div>
+                    </li>
+                    <li class="nav-item"><a href="manufacturers.html" class="nav-link">Manufacturers</a></li>
+                    <li class="nav-item"><a href="videos.html" class="nav-link">Videos</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <a href="contact.html" class="btn btn-primary header-cta">Request Quote</a>
+            </nav>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container-narrow text-center">
+                <span class="eyebrow">GET IN TOUCH</span>
+                <h1 class="display">Let's Discuss Your Equipment Needs</h1>
+                <p class="subheadline">[Placeholder: Contact intro text encouraging customers to reach out for consultations, quotes, service requests, or any questions about equipment solutions]</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="two-col">
+                    <!-- Left Column: Contact Information -->
+                    <div>
+                        <h2>Contact Information</h2>
+
+                        <div style="margin-top: var(--spacing-xl);">
+                            <h3 style="font-size: 1.125rem; margin-bottom: var(--spacing-sm);">Phone</h3>
+                            <p class="text-large">
+                                <a href="tel:6315862174" style="font-weight: 600;">(631) 586-2174</a>
+                            </p>
+                        </div>
+
+                        <div style="margin-top: var(--spacing-lg);">
+                            <h3 style="font-size: 1.125rem; margin-bottom: var(--spacing-sm);">Email</h3>
+                            <p class="text-large">
+                                <a href="mailto:sales@mailtech.com" style="font-weight: 600;">sales@mailtech.com</a>
+                            </p>
+                        </div>
+
+                        <div style="margin-top: var(--spacing-lg);">
+                            <h3 style="font-size: 1.125rem; margin-bottom: var(--spacing-sm);">Address</h3>
+                            <p class="text-large">
+                                625 Acorn St.<br>
+                                Deer Park, NY 11729 USA
+                            </p>
+                        </div>
+
+                        <div style="margin-top: var(--spacing-lg);">
+                            <h3 style="font-size: 1.125rem; margin-bottom: var(--spacing-sm);">Business Hours</h3>
+                            <p class="text-large">
+                                [Placeholder: Business hours]<br>
+                                Monday - Friday: 8:00 AM - 5:00 PM EST<br>
+                                Saturday - Sunday: Closed
+                            </p>
+                        </div>
+
+                        <div style="margin-top: var(--spacing-xl); padding: var(--spacing-lg); background: var(--color-light-gray); border-radius: var(--radius-md);">
+                            <h3 style="font-size: 1.125rem; margin-bottom: var(--spacing-sm);">Service Area</h3>
+                            <p><strong>Primary Service Area:</strong></p>
+                            <p>New York, New Jersey, Connecticut, Pennsylvania</p>
+                            <p style="margin-top: var(--spacing-sm);"><strong>Secondary Service Area:</strong></p>
+                            <p>North America & Mexico</p>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Contact Form -->
+                    <div>
+                        <div class="card">
+                            <h2>Send Us a Message</h2>
+                            <form id="contactForm" style="margin-top: var(--spacing-lg);">
+                                <div class="form-group">
+                                    <label for="contactName" class="form-label required">Name</label>
+                                    <input type="text" id="contactName" name="name" class="form-input" required>
+                                    <span class="form-error" id="contactNameError"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="contactEmail" class="form-label required">Email</label>
+                                    <input type="email" id="contactEmail" name="email" class="form-input" required>
+                                    <span class="form-error" id="contactEmailError"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="contactCompany" class="form-label required">Company</label>
+                                    <input type="text" id="contactCompany" name="company" class="form-input" required>
+                                    <span class="form-error" id="contactCompanyError"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="contactPhone" class="form-label">Phone</label>
+                                    <input type="tel" id="contactPhone" name="phone" class="form-input">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="contactInterest" class="form-label">Equipment Interest</label>
+                                    <select id="contactInterest" name="interest" class="form-select">
+                                        <option value="">Select an option...</option>
+                                        <option value="mailing">Mailing Equipment</option>
+                                        <option value="web-printing">Variable Web Printing</option>
+                                        <option value="packaging">Packaging Equipment</option>
+                                        <option value="supplies">Supplies & Parts</option>
+                                        <option value="service">Service & Support</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="contactMessage" class="form-label required">Message</label>
+                                    <textarea id="contactMessage" name="message" class="form-textarea" required></textarea>
+                                    <span class="form-error" id="contactMessageError"></span>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+
+                                <div id="formSuccess" class="form-success" style="display: none; margin-top: var(--spacing-md);">
+                                    Thank you! Your message has been sent successfully. We'll get back to you soon.
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Optional: Map Section -->
+        <section class="section section-bg-gray">
+            <div class="container">
+                <h2 class="text-center mb-xl">Our Location</h2>
+                <div class="placeholder-image image-rounded" style="min-height: 400px;">
+                    [Placeholder: Embedded Google Map or static map image showing Mailtech location at 625 Acorn St., Deer Park, NY 11729]
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">MAILTECH</div>
+                    <p class="footer-tagline">Your trusted partner since 1977</p>
+                    <div class="footer-contact">
+                        <a href="tel:6315862174">(631) 586-2174</a>
+                        <a href="mailto:sales@mailtech.com">sales@mailtech.com</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="manufacturers.html">Manufacturers</a></li>
+                        <li><a href="videos.html">Videos</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Service Area</h3>
+                    <p><strong>Primary:</strong><br>NY, NJ, CT, PA</p>
+                    <p><strong>Secondary:</strong><br>North America & Mexico</p>
+                    <p style="margin-top: var(--spacing-md);">625 Acorn St.<br>Deer Park, NY 11729 USA</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Manufacturers</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://www.digitalprint.com" target="_blank" rel="noopener">Digital Print (DPI)</a></li>
+                        <li><a href="https://buskro.com/" target="_blank" rel="noopener">Buskro</a></li>
+                        <li><a href="https://www.walcosystems.com/" target="_blank" rel="noopener">Walco</a></li>
+                        <li><a href="https://postmark-usa.com/" target="_blank" rel="noopener">Postmark</a></li>
+                        <li><a href="https://formax.com/" target="_blank" rel="noopener">Formax</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright © 2026 Mailtech. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
